@@ -31,6 +31,7 @@
 - `hello-world`：AI 编程阶段 1 课时视频
 - `chenxiang-cafe`：晨巷咖啡馆，单文件 HTML 小游戏（三版）
 - `qtgame-onet`：给 qtgame-onet 仓库交一个 PR
+- `learning-records`：文档提交的学习记录（飞书 wiki / docx）
 
 ### vibe-creating
 
