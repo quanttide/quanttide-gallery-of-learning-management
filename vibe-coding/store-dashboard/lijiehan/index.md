@@ -9,8 +9,6 @@
 - 参考材料：https://lite.class.quanttide.com/lessons/lesson-5-store-dashboard
 - 工作成果：https://ac327c17616cb40c.app.workbuddy.host/?sharecode=OHGNKPSGWM
 
-## 过程与评价
-
 ## 文件
 
 - 无本地文件，交付形态为在线作品链接：https://ac327c17616cb40c.app.workbuddy.host/?sharecode=OHGNKPSGWM

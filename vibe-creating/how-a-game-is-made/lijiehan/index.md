@@ -12,7 +12,7 @@
 - 作品链接：https://ai-coding-course-video.app.workbuddy.host/?sharecode=PPYKEOT23T
 - 素材：孟金曼的滁州夜市串串摊（https://chuzhou-night-skewers.app.workbuddy.host/?sharecode=ZSCXNMHBX6）
 
-### 作品说明
+### 作品内容
 
 把 AI 编程课一路做下来的经历剪成一条可刷的短视频，页面按「需求 → 改进意见 → 迭代 → 上线」四步铺开，观众直接扮演刷视频的用户提意见。首版按上课视频的路子讲步骤；改版按群里的反馈重做了一版，这次没留下逐条改动记录。
 

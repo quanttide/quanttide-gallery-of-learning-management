@@ -16,8 +16,6 @@
 
 本目录留存的 `promo_four_lessons.mp4` 为四节课宣传视频，作为学习路径中的成果记录一并提交。
 
-## 过程与评价
-
 ## 文件
 
 - `promo_four_lessons.mp4`（2.4 MB，时长 30 秒）

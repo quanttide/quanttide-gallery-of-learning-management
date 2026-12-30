@@ -10,7 +10,7 @@
 - 作品链接：https://chuzhou-night-market-comic.app.workbuddy.host/guide.html?sharecode=YLFWORR2NC
 - 同页其他入口：成品游戏 https://tycoon.game.quanttide.com 、六条提示词版 `promo_v.mp4`、宣传册 `brochure.html`
 
-### 作品说明
+### 作品内容
 
 把课上「一款游戏怎么做出来」的文字提示词做成竖屏引导视频，从真实成品倒推六步复刻一遍，页面把引导视频、成品游戏、提示词版与宣传册串成一个入口。同一天还发了一条 8 分钟的录屏版（群里直接发的 `566238739.mov`，未留外链）。
 
