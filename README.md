@@ -30,6 +30,7 @@
 - `store-dashboard`：做一个真实的门店经营看板
 - `hello-world`：AI 编程阶段 1 课时视频
 - `chenxiang-cafe`：晨巷咖啡馆，单文件 HTML 小游戏（三版）
+- `qtgame-onet`：给 qtgame-onet 仓库交一个 PR
 
 ### vibe-creating
 
@@ -37,3 +38,5 @@
 - `rain-night-reunion-trip`：漫画草稿《雨夜、聚餐与出差》
 - `how-a-game-is-made`：引导视频《一款游戏是怎么做出来的》
 - `four-lessons-promotion`：四节课宣传视频
+- `store-website`：给门店做官网（元宝调研后生成 HTML）
+- `game-asset-cards`：给游戏做素材卡与角色卡牌
